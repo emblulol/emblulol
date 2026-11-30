@@ -1,6 +1,8 @@
-# 你好，我是 XXX 👋
+# 你好哦！这里是emblulol
 
-物理化学 / 统计物理方向，这里放一些推导与综述文档。
+主业是化学，喜欢胶片摄影
+
+>26.12物理化学pre的内容
 
 ## 📄 文档
 
@@ -8,13 +10,9 @@
 | --- | --- | --- |
 | [三种统计分布的发现与推导（PDF）](docs/three-statistics-review.pdf) | 小综述：发现史、统一推导、适用判据（9 页） | 0.8 MB |
 | [二能级模型的重新推导（PDF）](docs/two-level-model.pdf) | 不用巨正则系综导出三种分布（10 页） | 1.0 MB |
-| [三种统计分布发现流程图（PDF）](docs/flow-diagram.pdf) | A4 横向流程图，矢量 | 0.1 MB |
+
 
 > 点击链接可在 GitHub 内直接预览 PDF，右上角可下载。
-
-## 流程图
-
-<img src="docs/flow-diagram.svg" width="720" alt="三种统计分布的发现流程">
 
 ## 关于
 
